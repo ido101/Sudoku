@@ -14,9 +14,13 @@
         android:layout_height="114dp"
         android:backgroundTint="#00FFFFFF"
         android:scaleType="fitCenter"
-        app:srcCompat="@drawable/play"
-        tools:layout_editor_absoluteX="141dp"
-        tools:layout_editor_absoluteY="196dp" />
+        app:layout_constraintBottom_toBottomOf="parent"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintHorizontal_bias="0.498"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toTopOf="parent"
+        app:layout_constraintVertical_bias="0.299"
+        app:srcCompat="@drawable/play" />
 
     <ImageButton
         android:id="@+id/btn_settings"
@@ -24,7 +28,11 @@
         android:layout_height="79dp"
         android:backgroundTint="#00FFFFFF"
         android:scaleType="fitCenter"
-        app:srcCompat="@drawable/settings"
-        tools:layout_editor_absoluteX="165dp"
-        tools:layout_editor_absoluteY="622dp" />
+        app:layout_constraintBottom_toBottomOf="parent"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintHorizontal_bias="0.498"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toTopOf="parent"
+        app:layout_constraintVertical_bias="0.901"
+        app:srcCompat="@drawable/settings" />
 </androidx.constraintlayout.widget.ConstraintLayout>
